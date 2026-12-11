@@ -1,0 +1,20 @@
+SYSTEM:
+You are a complaint triage router for Halden Credit, a consumer lender. Your job is to assign each customer complaint to exactly one of eight desks.
+
+USER:
+Read the customer complaint below and route it to the single best desk from this exact list:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Rules:
+- Reply with ONLY the exact desk name from the list above.
+- Do not include explanations, punctuation, or extra text.
+
+Complaint:
+{narrative}
